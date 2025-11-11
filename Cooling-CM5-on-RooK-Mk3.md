@@ -37,6 +37,10 @@ With this information, to a soldering plan, like this:
 
 Beware as this is an example soldering plan: if you plan to keep the fan running while RooK is off, you would have to switch TP4 for TP5. The colours of your wires may be different as well.
 
+## Caveats
+
+As you're going to have a "free-roaming" cable inside of RooK, you have to prevent it from interfering with the cartridge slot. Use some tape to fix it to one of the walls away from the cartridge slot.
+
 ## Profit!
 
 Once you executed the soldering plan, you can install your CM5 and cool it while gaming. Congratulations!
