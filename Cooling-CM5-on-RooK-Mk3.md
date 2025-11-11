@@ -10,7 +10,7 @@ There are a few test points on the board which can be used to provide power to t
 * TP4 is connected to GND - if a cartridge is put in
 * TP5 is connected to GND as soon as power is provided to the board.
 
-For running a Fan in a RooK at home we recommend using TP2 and TP4. For a RooK in a tournament or otherweise 24/7 operation setting, we recommend using TP2 and TP5, as the fan keeps running while cartridges are swapped. Of course even in tournament settings a FAN connected to TP2 and TP4 will do the job.
+For running a fan in a RooK at home we recommend using TP2 and TP4. For a RooK in a tournament or otherweise 24/7 operation setting, we recommend using TP2 and TP5, as the fan keeps running while cartridges are swapped. Of course even in tournament settings a FAN connected to TP2 and TP4 will do the job.
 
 ## What to connect
 
